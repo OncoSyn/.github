@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="OncoSyn — Research software only. Not clinical decision support.">
+  <rect x="0" y="0" width="1200" height="72" rx="10" fill="#0d1117" />
+  <rect x="2" y="2" width="1196" height="68" rx="10" fill="#11161d" stroke="#2b323b" stroke-width="1.2" />
+  <g stroke="#6e7681" stroke-width="1.5" fill="none" stroke-linecap="square"><path d="M 12 18 V 10 H 20" /><path d="M 1180 10 H 1188 V 18" /><path d="M 12 54 V 62 H 20" /><path d="M 1180 62 H 1188 V 54" /></g>
+  <circle cx="38" cy="36" r="4.5" fill="#f43087" />
+  <text x="54" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Onco<tspan fill="#f43087">Syn</tspan></text>
+  <text x="128" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">·  EVIDENCE TO EXPERIMENT  ·  MANIPAL, INDIA</text>
+  <text x="1166" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#8b949e">RESEARCH USE ONLY · NOT CLINICAL DECISION SUPPORT</text>
+</svg>
